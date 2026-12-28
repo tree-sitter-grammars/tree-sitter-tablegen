@@ -1,5 +1,4 @@
 ; Scopes
-
 [
   (class)
   (multiclass)
@@ -13,14 +12,12 @@
 ] @scope
 
 ; References
-
 [
   (var)
   (identifier)
 ] @reference
 
 ; Definitions
-
 (instruction
   (identifier) @definition.field)
 
@@ -30,7 +27,8 @@
 (include_directive
   (string) @definition.import)
 
-(template_arg (identifier) @definition.parameter)
+(template_arg
+  (identifier) @definition.parameter)
 
 (class
   name: (identifier) @definition.type)
@@ -39,10 +37,12 @@
   name: (identifier) @definition.type)
 
 (def
-  name: (value (_) @definition.type))
+  name: (value
+    (_) @definition.type))
 
 (defm
-  name: (value (_) @definition.type))
+  name: (value
+    (_) @definition.type))
 
 (defset
   name: (identifier) @definition.type)
