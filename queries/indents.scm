@@ -7,7 +7,7 @@
   (defvar)
   (foreach)
   (if)
-  (let) 
+  (let)
   (value_suffix)
 ] @indent
 
@@ -18,10 +18,22 @@
   ">"
 ] @indent_end
 
-[ "{" "}" ] @branch
+[
+  "{"
+  "}"
+] @branch
 
-[ "[" "]" ] @branch
+[
+  "["
+  "]"
+] @branch
 
-[ "(" ")" ] @branch
+[
+  "("
+  ")"
+] @branch
 
-[ "<" ">" ] @branch
+[
+  "<"
+  ">"
+] @branch
