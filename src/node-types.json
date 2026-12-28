@@ -953,6 +953,7 @@
   {
     "type": "tablegen_file",
     "named": true,
+    "root": true,
     "fields": {},
     "children": {
       "multiple": true,
@@ -1169,12 +1170,9 @@
     "named": true
   },
   {
-    "type": "code_escape_sequence",
-    "named": true
-  },
-  {
     "type": "comment",
-    "named": true
+    "named": true,
+    "extra": true
   },
   {
     "type": "con",
@@ -1346,7 +1344,8 @@
   },
   {
     "type": "multiline_comment",
-    "named": true
+    "named": true,
+    "extra": true
   },
   {
     "type": "ne",
@@ -1362,7 +1361,8 @@
   },
   {
     "type": "preprocessor_directive",
-    "named": true
+    "named": true,
+    "extra": true
   },
   {
     "type": "setdagop",
